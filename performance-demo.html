@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="performance-stage" content="deliberately-slow-baseline">
+  <title>Performance demonstration | Discover Galway</title>
+  <meta name="description" content="A clearly labelled coursework performance demonstration, not historical website performance.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Discover Galway</h1>
+    <p>Coursework performance demo: deliberately slow baseline</p>
+  </header>
+  <nav class="d-flex flex-wrap justify-content-center gap-3" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="experiences.html">Experiences</a>
+    <a href="plan.html">Plan Your Trip</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <main class="container">
+    <section>
+      <h2>Explore Galway City and Connemara</h2>
+      <p>Explore Galway City's streets, walk along Galway Bay, or head west to the mountains and coast of Connemara.</p>
+      <img class="img-fluid" src="assets/ireland-demo.png" alt="Grass-covered Irish coastal cliffs beside the Atlantic Ocean">
+    </section>
+    <section>
+      <h2>About this demonstration</h2>
+      <p>This slow baseline was deliberately constructed for coursework. It does not represent historical site performance. The normal Home page remains available through the navigation.</p>
+      <p>The same demonstration URL will be measured again after optimization.</p>
+    </section>
+    <section>
+      <h2>Where to go</h2>
+      <ul>
+        <li>Explore the Latin Quarter and Spanish Arch in Galway City</li>
+        <li>Walk the Salthill promenade towards Blackrock</li>
+        <li>Follow a trail in Connemara National Park</li>
+        <li>Visit Kylemore Abbey and its gardens</li>
+      </ul>
+      <a class="btn btn-success" href="experiences.html">View experiences</a>
+    </section>
+    <section>
+      <h2>Holiday checklist</h2>
+      <p>Tick the items you have packed for your trip.</p>
+      <label class="check"><input class="packing-item" type="checkbox" onchange="updateChecklist()"> Raincoat</label>
+      <label class="check"><input class="packing-item" type="checkbox" onchange="updateChecklist()"> Walking shoes</label>
+      <label class="check"><input class="packing-item" type="checkbox" onchange="updateChecklist()"> Phone charger</label>
+      <p id="packingStatus" aria-live="polite">0 of 3 items packed.</p>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Discover Galway</p></footer>
+</body>
+</html>
